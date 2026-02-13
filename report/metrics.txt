@@ -1,0 +1,35 @@
+==================================================
+  ÉVALUATION DU MODÈLE KNN (Enhanced)
+==================================================
+
+Best Parameters (GridSearchCV):
+  classifier__metric: manhattan
+  classifier__n_neighbors: 9
+  classifier__weights: distance
+
+--- Test Set Metrics ---
+Accuracy  : 0.9834
+Precision : 0.9036
+Recall    : 0.9868
+F1 Score  : 0.9434
+
+Confusion Matrix:
+[[458   8]
+ [  1  75]]
+
+Classification Report:
+              precision    recall  f1-score   support
+
+           0       1.00      0.98      0.99       466
+           1       0.90      0.99      0.94        76
+
+    accuracy                           0.98       542
+   macro avg       0.95      0.98      0.97       542
+weighted avg       0.98      0.98      0.98       542
+
+
+--- Cross-Validation (5-fold) ---
+accuracy    : 0.9844 ± 0.0031
+f1          : 0.9846 ± 0.0031
+precision   : 0.9733 ± 0.0056
+recall      : 0.9962 ± 0.0050

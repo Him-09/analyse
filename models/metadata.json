@@ -1,0 +1,58 @@
+{
+  "categories": [
+    "Cameras",
+    "Headphones",
+    "Laptops",
+    "Phones",
+    "TVs",
+    "Tablets"
+  ],
+  "features": [
+    "price",
+    "num_reviews",
+    "discount",
+    "log_price",
+    "log_num_reviews",
+    "desc_length",
+    "has_discount",
+    "price_savings",
+    "price_per_review",
+    "review_density",
+    "price_rank",
+    "popularity_score",
+    "is_budget",
+    "is_premium",
+    "category"
+  ],
+  "numeric_features": [
+    "price",
+    "num_reviews",
+    "discount",
+    "log_price",
+    "log_num_reviews",
+    "desc_length",
+    "has_discount",
+    "price_savings",
+    "price_per_review",
+    "review_density",
+    "price_rank",
+    "popularity_score",
+    "is_budget",
+    "is_premium"
+  ],
+  "categorical_features": [
+    "category"
+  ],
+  "best_params": {
+    "metric": "manhattan",
+    "n_neighbors": 9,
+    "weights": "distance"
+  },
+  "min_rating": 3,
+  "min_reviews": 5,
+  "test_accuracy": 0.9834,
+  "test_f1": 0.9434,
+  "cv_f1_mean": 0.9846,
+  "n_train": 3726,
+  "n_test": 542
+}

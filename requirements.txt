@@ -1,0 +1,24 @@
+selenium
+undetected-chromedriver
+webdriver-manager
+SpeechRecognition
+pydub
+requests
+imageio-ffmpeg
+
+# --- Data Science ---
+pandas
+numpy
+matplotlib
+seaborn
+scikit-learn
+joblib
+
+# --- Web Scraping ---
+beautifulsoup4
+lxml
+
+# --- Backend API ---
+fastapi
+uvicorn[standard]
+python-multipart
